@@ -143,3 +143,89 @@ for(var x = 0; x < 10; x++)
     }
 }
 ```
+
+## The following code will create a function, that returns a function:
+![BiteFuncAsReturn](https://user-images.githubusercontent.com/24946356/162301361-dc4e0d2b-8d1a-450a-ac9f-ddf94d666230.PNG)
+```
+module MainModule;
+
+import System;
+using System;
+
+// Fibonacci function as return value Example
+function FindFibonacciNumber(n)
+{
+    var count= 2;
+    var a = 1;
+    var b = 1;
+    var c = 1;
+    if(n == 0)
+    {
+        return 0;
+    }
+    while(count<n)
+    {
+        c = a + b;
+        a = b;
+        b = c; 
+        count++;
+    }
+
+    return c;
+}
+
+function FuncGiver()
+{
+    return FindFibonacciNumber;
+}
+
+
+var a = FuncGiver();
+
+for(var i = 0; i < 50; i++)
+{
+    PrintLine(a(i));
+}
+```
+
+## The following code will pass a function, to a function and call that passed function:
+![BiteFuncAsArg](https://user-images.githubusercontent.com/24946356/162301881-122c8cc9-dc18-4fcf-9102-65412efc6820.PNG)
+```
+module MainModule;
+
+import System;
+using System;
+
+// Fibonacci function as argument Example
+function FindFibonacciNumber(n)
+{
+    var count= 2;
+    var a = 1;
+    var b = 1;
+    var c = 1;
+    if(n == 0)
+    {
+        return 0;
+    }
+    while(count<n)
+    {
+        c = a + b;
+        a = b;
+        b = c; 
+        count++;
+    }
+
+    return c;
+}
+
+function FuncCall(n)
+{
+    for(var i = 0; i < 50; i++)
+    {
+        PrintLine(n(i));
+    }
+}
+
+
+FuncCall(FindFibonacciNumber);
+```
