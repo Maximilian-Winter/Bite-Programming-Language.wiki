@@ -144,7 +144,7 @@ for(var x = 0; x < 10; x++)
 }
 ```
 
-## The following code will create a function, that returns a function:
+## The following code will create a function, that returns a function and call that function afterwards:
 ![BiteFuncAsReturn](https://user-images.githubusercontent.com/24946356/162301361-dc4e0d2b-8d1a-450a-ac9f-ddf94d666230.PNG)
 ```
 module MainModule;
