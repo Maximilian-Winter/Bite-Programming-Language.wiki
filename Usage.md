@@ -1,4 +1,3 @@
-# Usage
 The easiest way to get up and running is to use the REPL(Read Evalue Print Loop) in the Bite CLI, just start the bitevm.exe with the `-r` option. Now you can input your code line wise into the REPL. A main module is already created for you! So you can start with the actual code. You can exit REPL session by entering `exit`
 
 ```
@@ -18,7 +17,7 @@ Another way to get up and running is to use the Bite dll in C# to create an inst
 
         BITECompiler compiler = new BITECompiler();
 
-        BiteProgram program = compiler.Compile( "MainModule", files.Select(File.ReadAllText));
+        BiteProgram program = compiler.Compile( files.Select(File.ReadAllText));
 
         program.Run();
 ```
