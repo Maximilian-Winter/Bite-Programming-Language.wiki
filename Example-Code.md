@@ -1,4 +1,4 @@
-Code for calculating the first 50 fibonacci number and write them to console.
+Code for calculating the first 50 fibonacci number and write them to the console.
 ```
 module MainModule;
 
