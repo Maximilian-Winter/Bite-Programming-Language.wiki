@@ -1,5 +1,3 @@
-# Importing and using C# Types and Objects.
-
 You can import c# types into a module. For example, to write to the console you can use the `CSharpInterface` object like so:
 
 ```
