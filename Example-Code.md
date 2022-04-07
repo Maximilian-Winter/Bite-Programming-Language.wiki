@@ -39,6 +39,11 @@ for(var i = 0; i < 50; i++)
 ## Simple code to show the use of inheritance and access of members:
 ![BiteClasses](https://user-images.githubusercontent.com/24946356/162202377-444a4156-d257-48bc-b3ba-7dfdd215ff7e.PNG)
 ```
+module MainModule;
+
+import System;
+using System;
+
 class Foo
 {
     var x = 5;
@@ -65,6 +70,11 @@ PrintLine(t.x);
 ## The following code will calculate and print the 2-, 4-, 8-, 16-, 32- and 64-th Prime Number:
 ![BitePrime](https://user-images.githubusercontent.com/24946356/161903979-3d4cbdc5-8d22-4bcd-9719-a75428227d6a.PNG)
 ```
+module MainModule;
+
+import System;
+using System;
+
 function FindPrimeNumber(n)
 {
     var count=0;
@@ -103,6 +113,11 @@ PrintLine(FindPrimeNumber(64));
 ## The following code will create a dynamic array and fill it with strings. Then it will print out the array elements:
 ![biteDynamic](https://user-images.githubusercontent.com/24946356/161903997-fe14fa25-9b80-4962-aeec-a977052b834a.PNG)
 ```
+module MainModule;
+
+import System;
+using System;
+
 var c = new Object();
 var f = 0;
 for(var x = 0; x < 10; x++)
