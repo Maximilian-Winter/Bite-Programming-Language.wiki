@@ -1,4 +1,5 @@
-## Code for calculating the first 50 fibonacci number and write them to the console.
+## Code for calculating the first 50 fibonacci number and write them to the console:
+![BiteFibo](https://user-images.githubusercontent.com/24946356/162203003-13b87476-4d38-4187-9b76-fbdcc2ae5c6a.PNG)
 ```
 module MainModule;
 
@@ -35,7 +36,8 @@ for(var i = 0; i < 50; i++)
 ```
 
 
-## Simple code to show the use of inheritance and access of members.
+## Simple code to show the use of inheritance and access of members:
+![BiteClasses](https://user-images.githubusercontent.com/24946356/162202377-444a4156-d257-48bc-b3ba-7dfdd215ff7e.PNG)
 ```
 class Foo
 {
@@ -57,19 +59,11 @@ function TestFunction(n)
 
 var t = new TestClass(500);
 PrintLine(t.x);
-
-var a = new TestClass(150);
-
-PrintLine(a.x);
-
-TestFunction(a);
-
-PrintLine(a.x);
-
 ```
 
 
 ## The following code will calculate and print the 2-, 4-, 8-, 16-, 32- and 64-th Prime Number:
+![BitePrime](https://user-images.githubusercontent.com/24946356/161903979-3d4cbdc5-8d22-4bcd-9719-a75428227d6a.PNG)
 ```
 function FindPrimeNumber(n)
 {
@@ -107,6 +101,7 @@ PrintLine(FindPrimeNumber(64));
 
 
 ## The following code will create a dynamic array and fill it with strings. Then it will print out the array elements:
+![biteDynamic](https://user-images.githubusercontent.com/24946356/161903997-fe14fa25-9b80-4962-aeec-a977052b834a.PNG)
 ```
 var c = new Object();
 var f = 0;
