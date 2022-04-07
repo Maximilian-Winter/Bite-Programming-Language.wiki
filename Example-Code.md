@@ -1,4 +1,4 @@
-Code for calculating the first 50 fibonacci number and write them to the console.
+## Code for calculating the first 50 fibonacci number and write them to the console.
 ```
 module MainModule;
 
@@ -32,4 +32,38 @@ for(var i = 0; i < 50; i++)
 {
     PrintLine(FindFibonacciNumber(i));
 }
+```
+
+
+## Simple code to show the use of inheritance and access of members.
+```
+class Foo
+{
+    var x = 5;
+}
+
+class TestClass : Foo
+{
+    function TestClass(n)
+    {
+        x = n;
+    }
+}
+
+function TestFunction(n)
+{
+    n.x = 10;
+}
+
+var t = new TestClass(500);
+PrintLine(t.x);
+
+var a = new TestClass(150);
+
+PrintLine(a.x);
+
+TestFunction(a);
+
+PrintLine(a.x);
+
 ```
