@@ -13,7 +13,7 @@
 ### [Here you can find information on about how to use it.](https://github.com/Maximilian-Winter/Bite-Programming-Language/wiki/Usage)
 
 
-### [Here you can find information on about how to use the Bite Command Line Interface it.](https://github.com/Maximilian-Winter/Bite-Programming-Language/wiki/Bite-CLI)
+### [Here you can find information on about how to use the Bite Command Line Interface.](https://github.com/Maximilian-Winter/Bite-Programming-Language/wiki/Bite-CLI)
 
 
 
