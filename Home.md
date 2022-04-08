@@ -91,6 +91,7 @@ for ( var i = 0; i < 10; i++ ) {
 }
 
 ```
+## More information
 
 ### [Here you can find general information about the language.](https://github.com/Maximilian-Winter/Bite-Programming-Language/wiki/About-the-Language)
 
