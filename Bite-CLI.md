@@ -1,10 +1,14 @@
-You can download the Bite CLI known as bitevm (here)[http://link.to.bitevm]
+While BiteVM is a library intended for use as an embedded virtual machine in a Unity or C# application, we have made a command line interface available for playing around with the language and executing your own programs without needing to compile a C# application.
+
+You will need .NET 4.6.2, which should already be available on all Windows 10 and 11 machines.
+
+You can download the Bite CLI `bitevm` [here](http://link.to.bitevm).
 
 # The REPL
 
-The easiest way to get up and running is to use the REPL (Read Evaluate Print Loop) in the Bite CLI. Start `bitevm` without command line arguments. A main module is already created for you, so you can start with the actual code. 
+The easiest way to get up and running is to use the REPL (Read Evaluate Print Loop) in the Bite CLI. Start `bitevm` without command line arguments. A main module is already created for you, so you can start writing actual code. Whenever you press enter it will immediately execute the statement and compile it into the module.
 
-You can exit REPL session by entering `exit`
+You can exit your REPL session by typing `exit` or pressing CTRL+Z
 
 ```
 Bite Programming Langauge v0.1 (c) 2022
@@ -23,6 +27,38 @@ type 'exit' or ^Z to quit. type 'help' for help.
 
 !!! Goodbye !!!
 
+```
+
+## Executing multi-statement code in `bitevm`
+
+You can declare classes and functions in the CLI. Enter `declare` at the command prompt and you will be greeted with this message:
+
+```
+-- DECLARE START --
+You are now declaring. Press ^Z to stop and compile your declaration.
+```
+
+You can now declare a multi-statement code such as a function. Pressing enter will allow you continue editing instead of immediately executing the statement.
+
+Press CTRL+Z to complete the declaration and return to normal (evaluation) mode.
+
+```
+function foo() {
+   PrintLine("Hello World!");
+}
+^z
+-- DECLARE END --
+```
+
+If all went well there should be no errors.  Now you can call your function from the command prompt:
+
+## Resetting the module
+
+All code in the REPL is written to a predefined module where your variables, functions and classes are declared. To start over, enter `reset` at the command prompt to start with a fresh module.  Just remember that all your declarations will be lost!
+
+```
+> foo();
+Hello World!
 ```
 
 # Executing Bite modules
@@ -47,4 +83,4 @@ The following command will compile the bite modules `main.bite` and `hello.bite`
 
 # Compiling the Bite CLI
 
-The `Bite.Cli` project outputs a self-contained executable in `bin\<Configuration>\net462\ILMerge\bitevm.exe` where `<Configuration>` is your current configuration, i.e. either `Debug` or `Release`.
+If you want to compile `bitevm` yourself, the `Bite.Cli` project outputs a self-contained executable in `bin\<Configuration>\net462\ILMerge\bitevm.exe` where `<Configuration>` is your current configuration, i.e. either `Debug` or `Release`.
