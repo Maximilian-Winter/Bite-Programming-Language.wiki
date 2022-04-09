@@ -1,5 +1,9 @@
-## Code for calculating the first 50 fibonacci number and write them to the console:
+## Fibonacci
+
+Calculates the first 50 fibonacci numbers and writes them to the console
+
 ![BiteFibo](https://user-images.githubusercontent.com/24946356/162203003-13b87476-4d38-4187-9b76-fbdcc2ae5c6a.PNG)
+
 ```
 module MainModule;
 
@@ -35,9 +39,12 @@ for(var i = 0; i < 50; i++)
 }
 ```
 
+## Class Inheritance
 
-## Simple code to show the use of inheritance and access of members:
+Demonstrates the use of inheritance and access of members.
+
 ![BiteClasses](https://user-images.githubusercontent.com/24946356/162202377-444a4156-d257-48bc-b3ba-7dfdd215ff7e.PNG)
+
 ```
 module MainModule;
 
@@ -66,9 +73,12 @@ var t = new TestClass(500);
 PrintLine(t.x);
 ```
 
+## Primes
 
-## The following code will calculate and print the 2-, 4-, 8-, 16-, 32- and 64-th Prime Number:
+The following code will calculate and print the 2nd, 4th, 8th, 16th, 32nd and 64th prime numbers.
+
 ![BitePrime](https://user-images.githubusercontent.com/24946356/161903979-3d4cbdc5-8d22-4bcd-9719-a75428227d6a.PNG)
+
 ```
 module MainModule;
 
@@ -109,9 +119,12 @@ PrintLine(FindPrimeNumber(32));
 PrintLine(FindPrimeNumber(64));
 ```
 
+# Dynamic Arrays
 
-## The following code will create a dynamic array and fill it with strings. Then it will print out the array elements:
+The following code will create a dynamic array and fill it with strings, and then print out the array elements.
+
 ![biteDynamic](https://user-images.githubusercontent.com/24946356/161903997-fe14fa25-9b80-4962-aeec-a977052b834a.PNG)
+
 ```
 module MainModule;
 
@@ -144,8 +157,12 @@ for(var x = 0; x < 10; x++)
 }
 ```
 
-## The following code will create a function, that returns a function and call that function afterwards:
+## Higher-order functions
+
+The following code will create a function that returns a function and call the returned function.
+
 ![BiteFuncAsReturn](https://user-images.githubusercontent.com/24946356/162301361-dc4e0d2b-8d1a-450a-ac9f-ddf94d666230.PNG)
+
 ```
 module MainModule;
 
@@ -188,8 +205,12 @@ for(var i = 0; i < 50; i++)
 }
 ```
 
-## The following code will pass a function, to a function and call that passed function:
+## Functions as First-class Citizens
+
+The following code will pass a function to a function and call the passed function.
+
 ![BiteFuncAsArg](https://user-images.githubusercontent.com/24946356/162301881-122c8cc9-dc18-4fcf-9102-65412efc6820.PNG)
+
 ```
 module MainModule;
 
