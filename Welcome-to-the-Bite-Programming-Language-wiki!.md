@@ -1,6 +1,4 @@
-# Welcome to the Bite Programming Language wiki!
-
-## What is Bite?
+# What is Bite?
 
 **Bite** (ˈbīt, pronounced the same as the word "byte") is a _dynamically-typed_ _object-oriented_ programming language that syntactically resembles C# and a bit of JavaScript.
 
@@ -10,13 +8,13 @@ Bite compiles to a bytecode that is run on a virtual machine. The reference virt
 
 **BiteVM runs on top of .NET, and supports .NET 4.6.2 as a .NET Framework library, and .NET Core 3.1 up to .NET 6.0 as a netstandard 2.0 library.**
 
-## Getting Started
+# Getting Started
 
 To try out Bite, you will need to download the [BiteVM](http://link.to.bitevm). It's a command line program that will compile and interpret Bite programs. You can also execute Bite code directly in BiteVM's REPL (Read Eval Print Loop) mode.  
 
 You can use your favorite editor to create Bite programs, but we have a [Visual Studio Code Extension](http://link.to.extension). that gives .bite programs syntax highlighting.
 
-## Writing code in Bite
+# Writing code in Bite
 
 Bite code revolves around **modules**. To create a module, you define it with the `module` directive, and then you can start writing code in it.
 
@@ -33,7 +31,7 @@ System.PrintLine("Hello World!");
 
 Save the file, then run the program using the command `bitevm.exe -i hello.bite`. Congratulations, you just wrote and executed your first Bite program!
 
-## HelloWorld Code
+# HelloWorld Code
 
 The first line of code `module HelloWorld;` defines the module we are in, and should always be the first, non-comment line of code in you module.
 
@@ -68,7 +66,7 @@ SayMessage(hello);
 
 One restriction of Bite is that you must declare something before you can use it. (Sorry JavaScript folks, no hoisting here!) So you cannot place the function declaration after the code that uses it.
 
-## Classes
+# Classes
 
 Bite is object-oriented, meaning we can create classes within modules to further manage our code. When creating a class, create a `function` with the same name as the class to define the constructor. You can define properties as variables in the class, and of course functions as well.
 
@@ -95,7 +93,7 @@ class Messenger {
 
 ```
 
-### Creating a class Instance
+## Creating a class Instance
 
 Create an instance of a class using the `new` keyword. You can pass arguments to the constructor here.
 
