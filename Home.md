@@ -4,43 +4,55 @@
 
 **Bite** (ˈbīt, pronounced the same as the word "byte") is a _dynamically-typed_ _object-oriented_ programming language that syntactically resembles C# and a bit of JavaScript.
 
-The initial goal of Bite is to be a simple runtime scripting language for Unity, or any C# application, and to be able to have access to C# types and objects within the language.
+The initial goal of Bite is to be a simple runtime scripting language for Unity, and any C# application, and to be able to have access to C# types and objects from within the Bite language.
 
-Bite compiles to a bytecode that is run on a virtual machine. The reference virtual machine, BiteVM, is a stack-based virtual machine written in C#.
+Bite compiles to a bytecode that is run on a virtual machine. The reference virtual machine, BiteVM, is a stack-based virtual machine written in C#, and implemented as a library that you can import into your C# and Unity applications.
+
+**BiteVM runs on top of .NET, and supports .NET 4.6.2 as a .NET Framework library, and .NET Core 3.1 up to .NET 6.0 as a netstandard 2.0 library.**
 
 ## Getting Started
 
-To try out Bite, you will need to download the [BiteVM](http://link.to.bitevm). It's a command line program that will compile and interpret Bite programs. You can also execute Bite code directly in REPL (Read Eval Print Loop) mode.  You can use your favorite editor to create Bite programs, but we have a [Visual Studio Code Extension](http://link.to.extension). that gives .bite programs syntax highlighting.
+To try out Bite, you will need to download the [BiteVM](http://link.to.bitevm). It's a command line program that will compile and interpret Bite programs. You can also execute Bite code directly in BiteVM's REPL (Read Eval Print Loop) mode.  
+
+You can use your favorite editor to create Bite programs, but we have a [Visual Studio Code Extension](http://link.to.extension). that gives .bite programs syntax highlighting.
 
 ## Writing code in Bite
 
-Bite code revolves around modules. To create a module, you define it with the `module` directive. Then you can start writing code in it!
+Bite code revolves around **modules**. To create a module, you define it with the `module` directive, and then you can start writing code in it.
 
-Create a new file named `hello.bite` and enter the following code.
+To try it out, create a new file named `hello.bite` and enter the following code.
 
 ```bite
+// My first Bite program
 module HelloWorld;
 
-// My first Bite program
-
-import System; // required for the PrintLine function
+import System;
 
 System.PrintLine("Hello World!");
 ```
 
 Save the file, then run the program using the command `bitevm.exe -i hello.bite`. Congratulations, you just wrote and executed your first Bite program!
 
-## Variables, Functions, and Classes
+## HelloWorld Code
 
-A **module** encapsulates variables, functions, classes, and even code, as we just saw.  Let's create a variable and a function and use it to display a message.
+The first line of code `module HelloWorld;` defines the module we are in, and should always be the first, non-comment line of code in you module.
+
+You'll notice that the second line of code says `import System;`. Importing a module makes the methods and variables of that module available to the module importing it through the module namespace.  It will also run any code inside the module, if there is any. More on that later.
+
+`System` is a special module that contains useful methods, one of which is `PrintLine`, which, you guessed it, prints a line of text. 
+
+The third line of code invokes `Printline` through the `System` module namespace.
+
+## Variables and Functions
+
+A **module** encapsulates variables, functions, classes, and even code, as we just saw. Let's create a variable and a function and use it to display a message. We will also introduce the `using` directive to make things easier for us.
 
 ```bite
-module HelloWorld2;
-
 // My second Bite program
+module Example2;
 
-import System; // required for the PrintLine function
-using System;  // so that we don't have to type System before PrintLine
+import System;
+using System;  // so that we don't have to keep typing System before PrintLine
 
 // declare a function
 function SayMessage(message) {
@@ -54,59 +66,40 @@ var hello = "Hello World";
 SayMessage(hello);
 ```
 
-Bite is object-oriented, meaning we can create classes within modules to further manage our code. When creating a class, create a function with the same name as the class to define the constructor.
+## Classes
+
+Bite is object-oriented, meaning we can create classes within modules to further manage our code. When creating a class, create a `function` with the same name as the class to define the constructor. You can define properties as variables in the class, and of course functions as well.
 
 ```bite
-module HelloWorld2;
-import System; 
-using System; 
+module Example3;
+import System;
+using System;
 
-class Notification {
+class Messenger {
+   // declare property "_message"
+   var _message; 
    
-   var _counter = 0;
-   var _message;
-   var _trigger;
-
-   // This is our constructor
-   function Notification ( message, trigger ) {
+   // declare constructor
+   function Messager(message) {
       _message = message;
-      _trigger = trigger;
    }
 
-   function Tick() {
-      _counter++;
-      if ( _counter == _trigger ) {
-         PrintLine(message);
-      } else {
-         PrintLine(_counter);
-      }
+   // declare function
+   function SayMessage() {
+      PrintLine(_message);
    }
 
-}
-
-var notify = new Notification( "Work Complete!", 10 ); 
-
-for ( var i = 0; i < 10; i++ ) {
-   notify.Tick();
 }
 
 ```
-## More information
 
-### [Here you can find general information about the language.](https://github.com/Maximilian-Winter/Bite-Programming-Language/wiki/About-the-Language)
+### Creating a class Instance
 
+Create an instance of a class using the `new` keyword. You can pass arguments to the constructor here.
 
-### [Here you can find information on the syntax.](https://github.com/Maximilian-Winter/Bite-Programming-Language/wiki/Language-Syntax)
+```
+var msgr = new Messenger("Bite rocks!");
 
+msgr.SayMessage();
+```
 
-### [Here you can find example code.](https://github.com/Maximilian-Winter/Bite-Programming-Language/wiki/Example-Code)
-
-
-### [Here you can find information on about how to use it.](https://github.com/Maximilian-Winter/Bite-Programming-Language/wiki/Usage)
-
-
-### [Here you can find information on about how to use the Bite Command Line Interface.](https://github.com/Maximilian-Winter/Bite-Programming-Language/wiki/Bite-CLI)
-
-
-
-### [Here you can find information on about how to use the c# type and object import system.](https://github.com/Maximilian-Winter/Bite-Programming-Language/wiki/Importing-and-using-C%23-Types-and-Objects)
