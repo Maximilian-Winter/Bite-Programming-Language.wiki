@@ -16,11 +16,7 @@ To try out Bite, you will need to download the [BiteVM](http://link.to.bitevm). 
 
 You can use your favorite editor to create Bite programs, but we have a [Visual Studio Code Extension](http://link.to.extension). that gives .bite programs syntax highlighting.
 
-To incorporate BiteVM into your C# application, install the [Bite nuget package](http://link.to.nuget):
-
-```
-Install-package BiteVM
-```
+If you want to use BiteVM in your Unity or C# application, see [here](jttp://link.to.integration)
 
 # Writing code in Bite
 
