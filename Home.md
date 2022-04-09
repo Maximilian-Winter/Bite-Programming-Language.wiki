@@ -66,6 +66,8 @@ var hello = "Hello World";
 SayMessage(hello);
 ```
 
+One restriction of Bite is that you must declare something before you can use it. (Sorry JavaScript folks, no hoisting here!) So you cannot place the function declaration after the code that uses it.
+
 ## Classes
 
 Bite is object-oriented, meaning we can create classes within modules to further manage our code. When creating a class, create a `function` with the same name as the class to define the constructor. You can define properties as variables in the class, and of course functions as well.
