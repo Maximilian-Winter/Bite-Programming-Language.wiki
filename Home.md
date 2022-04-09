@@ -43,7 +43,7 @@ You'll notice that the second line of code says `import System;`. Importing a mo
 
 The third line of code invokes `Printline` through the `System` module namespace.
 
-## Variables and Functions
+# Variables and Functions
 
 A **module** encapsulates variables, functions, classes, and even code, as we just saw. Let's create a variable and a function and use it to display a message. We will also introduce the `using` directive to make things easier for us.
 
