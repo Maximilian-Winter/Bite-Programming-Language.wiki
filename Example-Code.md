@@ -1,4 +1,4 @@
-## Fibonacci
+# Fibonacci
 
 Calculates the first 50 fibonacci numbers and writes them to the console
 
@@ -39,41 +39,7 @@ for(var i = 0; i < 50; i++)
 }
 ```
 
-## Class Inheritance
-
-Demonstrates the use of inheritance and access of members.
-
-![BiteClasses](https://user-images.githubusercontent.com/24946356/162202377-444a4156-d257-48bc-b3ba-7dfdd215ff7e.PNG)
-
-```
-module MainModule;
-
-import System;
-using System;
-
-class Foo
-{
-    var x = 5;
-}
-
-class TestClass : Foo
-{
-    function TestClass(n)
-    {
-        x = n;
-    }
-}
-
-function TestFunction(n)
-{
-    n.x = 10;
-}
-
-var t = new TestClass(500);
-PrintLine(t.x);
-```
-
-## Primes
+# Primes
 
 The following code will calculate and print the 2nd, 4th, 8th, 16th, 32nd and 64th prime numbers.
 
@@ -119,6 +85,40 @@ PrintLine(FindPrimeNumber(32));
 PrintLine(FindPrimeNumber(64));
 ```
 
+# Class Inheritance
+
+Demonstrates the use of inheritance and access of members.
+
+![BiteClasses](https://user-images.githubusercontent.com/24946356/162202377-444a4156-d257-48bc-b3ba-7dfdd215ff7e.PNG)
+
+```
+module MainModule;
+
+import System;
+using System;
+
+class Foo
+{
+    var x = 5;
+}
+
+class TestClass : Foo
+{
+    function TestClass(n)
+    {
+        x = n;
+    }
+}
+
+function TestFunction(n)
+{
+    n.x = 10;
+}
+
+var t = new TestClass(500);
+PrintLine(t.x);
+```
+
 # Dynamic Arrays
 
 The following code will create a dynamic array and fill it with strings, and then print out the array elements.
@@ -157,7 +157,7 @@ for(var x = 0; x < 10; x++)
 }
 ```
 
-## Higher-order functions
+# Higher-order functions
 
 The following code will create a function that returns a function and call the returned function.
 
@@ -205,7 +205,7 @@ for(var i = 0; i < 50; i++)
 }
 ```
 
-## Functions as First-class Citizens
+# Functions as First-class Citizens
 
 The following code will pass a function to a function and call the passed function.
 
