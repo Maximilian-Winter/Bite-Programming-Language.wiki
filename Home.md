@@ -16,6 +16,12 @@ To try out Bite, you will need to download the [BiteVM](http://link.to.bitevm). 
 
 You can use your favorite editor to create Bite programs, but we have a [Visual Studio Code Extension](http://link.to.extension). that gives .bite programs syntax highlighting.
 
+To incorporate BiteVM into your C# application, install the [Bite nuget package](http://link.to.nuget):
+
+```
+Install-package BiteVM
+```
+
 # Writing code in Bite
 
 Bite code revolves around **modules**. To create a module, you define it with the `module` directive, and then you can start writing code in it.
@@ -105,3 +111,4 @@ var msgr = new Messenger("Bite rocks!");
 msgr.SayMessage();
 ```
 
+# Integrating BiteVM into your C# application
