@@ -2,7 +2,7 @@ While BiteVM is a library intended for use as an embedded virtual machine in a U
 
 You can download the Bite CLI `bitevm` [here](http://link.to.bitevm).
 
-You will need .NET 4.6.2, which should already be available on all Windows 10 and 11 machines.  You can also run bitevm in Linux!
+You will need .NET 4.6.2, which should already be available on all Windows 10 and 11 machines. `bitevm` is also available in Linux-x64 and OSX-x64!
 
 # The REPL
 
