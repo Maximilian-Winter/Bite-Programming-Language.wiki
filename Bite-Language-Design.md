@@ -54,6 +54,44 @@ Module A can be called a "root" module as no other modules depend on it, and it 
 
 ## Multiple "child" modules.
 
+If a module imports more than one child module, the order they will be executed will depend on the order they are imported.
+
+
+```
+module ModuleA;
+import System;
+using System;
+import ModuleC;
+using ModuleC;
+import ModuleB;
+using ModuleB;
+
+PrintLine("Starting Module A...");
+```
+
+```
+module ModuleB;
+import System;
+using System;
+
+PrintLine("Starting Module B...");
+```
+
+```
+module ModuleC;
+import System;
+using System;
+
+PrintLine("Starting Module B...");
+```
+
+```
+Starting Module C...
+Starting Module B...
+Starting Module A...
+```
+
+
 ## Multiple "root" modules.
 
 
