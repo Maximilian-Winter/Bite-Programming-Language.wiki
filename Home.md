@@ -1,3 +1,5 @@
+Welcome to the Bite Programming Language wiki!
+
 # What is Bite?
 
 **Bite** (ˈbīt, pronounced the same as the word "byte") is a _dynamically-typed_ _object-oriented_ programming language that syntactically resembles C# and a bit of JavaScript.
