@@ -1,4 +1,12 @@
-Create an instance of the `BITECompiler` class and call the `Compile()` method. The only argument is an `IEnumerable<string>` that takes a collection of strings that contain the Bite code of each module. For this sample the modules are being loaded from disk, but they can come from memory as they are compiled during runtime.
+Install the Nuget package for BiteVM
+
+```ps
+> Install-package BiteVM
+```
+
+Create an instance of the `BiteCompiler` class and call the `Compile()` method. The only argument is an `IEnumerable<string>` that takes a collection of strings that contain the Bite code of each module. For this sample the modules are being loaded from disk, but they can come from memory as they are compiled during runtime.
+
+The function will return a `BiteProgram` instance. You can call the `Run()` method on this object to execute the compiled Bite modules.
 
 ```c#
         IEnumerable < string > files = Directory.EnumerateFiles(
@@ -6,9 +14,9 @@ Create an instance of the `BITECompiler` class and call the `Compile()` method. 
             "*.bite",
             SearchOption.AllDirectories );
 
-        BITECompiler compiler = new BITECompiler();
+        BiteCompilercompiler = new BiteCompiler();
 
-        BiteProgram program = compiler.Compile( files.Select(File.ReadAllText));
+        BiteProgram program = compiler.Compile( files.Select( File.ReadAllText ) );
 
         program.Run();
 ```
