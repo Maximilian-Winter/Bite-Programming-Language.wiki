@@ -109,4 +109,4 @@ msgr.SayMessage();
 
 # Integrating BiteVM into your C# application
 
-If you are looking to use BiteVM in your Unity or C# application, see [here](../Integrating-BiteVM-into-your-C%23-application)
+If you are looking to use BiteVM in your Unity or C# application, see [here](https://github.com/Maximilian-Winter/Bite-Programming-Language/wiki/Integrating-BiteVM-into-your-C%23-application)
