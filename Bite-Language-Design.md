@@ -1,6 +1,6 @@
-This section deals with more on the documenting the internals of the language and it's current behavior.
+This section deals with more on the documenting the internals of the language and its current behavior.
 
-If you are looking for how to code using Bite, see [Syntax](Syntax)
+If you are looking for how to code using Bite, see [Syntax](../Syntax)
 
 # Modules
 
@@ -8,11 +8,11 @@ A module houses functions, variables, classes and code. The last part, code is i
 
 ## Module compilation and execution order
 
-When you compile a Bite program, you pass in the list of modules that are part of the program.  Each module may import one or more of the other modules included in the program.
+When you compile a Bite program, you pass in the list of modules that are part of the program. Each module may import one or more of the other modules included in the program.  
 
-In order to compile the program correctly, the modules must be processed in the correct order.  To do this a dependency tree is generated based on the imports of each module.  
+You can pass the modules in any order to `Compile`, but for the program to compile correctly, the modules must be processed in the correct order.  To do this a _dependency tree_ is generated based on the _imports_ of each module.
 
-For example, a program might have 2 modules A and B, where A imports B. When you compile the modules using the BiteCompiler class, you would pass the modules code as an argument into Compile. The order you pass them in does not matter.
+For example, a program might have 2 modules A and B, where A imports B. When you compile the modules using the `BiteCompiler` class, you would pass the modules code as an argument into Compile. The order you pass them in does not matter.
 
 ```mermaid
 graph TD; 
