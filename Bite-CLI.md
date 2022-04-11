@@ -4,7 +4,9 @@ You can download the Bite CLI `bitevm` [here](http://link.to.bitevm).
 
 You will need .NET 4.6.2, which should already be available on all Windows 10 and 11 machines. `bitevm` is also available in Linux-x64 and OSX-x64!
 
-# The REPL
+The CLI has two modes, [REPL mode](#repl-mode) and [Compile and Interpret mode](#compile-and-interpret-mode)
+
+# REPL mode
 
 The easiest way to get up and running is to use the REPL (Read Evaluate Print Loop) in the Bite CLI. Start `bitevm` without command line arguments. A main module is already created for you, so you can start writing actual code. Whenever you press enter it will immediately execute the statement and compile it into the module.
 
@@ -52,18 +54,22 @@ function foo() {
 
 If all went well there should be no errors.  Now you can call your function from the command prompt:
 
-## Resetting the module
-
-All code in the REPL is written to a predefined module where your variables, functions and classes are declared. To start over, enter `reset` at the command prompt to start with a fresh module.  Just remember that all your declarations will be lost!
-
 ```
 > foo();
 Hello World!
 ```
 
-# Executing Bite modules
+## Resetting the module
 
-If you'd like to build full programs with modules, create `.bite` modules, and run them with `bitevm` using the command line arguments `-p` or `-i`
+All code in the REPL is written to a predefined module where your variables, functions and classes are declared. To start over, enter `reset` at the command prompt to start with a fresh module.  Just remember that all your declarations will be lost!
+
+# Compile and Interpret mode
+
+If you'd like to build full programs, create modules with the `.bite` extension and save them to a folder, then run them with `bitevm` using the command line arguments `-p` or `-i`
+
+## Compile Path
+
+You can point `bitevm` at a path and it will compile all `.bite` files in the folder and all subfolders, recursively.
 
 `-p` - specify the path containing all the `.bite` modules to be included in your program
 
@@ -72,6 +78,8 @@ The following command will compile the bite modules in the folder `.\TestProgram
 ```
   bitevm -p .\TestProgram
 ```
+
+## Compile specific modules
 
 `-i` - specify individual `.bite` modules to be included in your program
 
