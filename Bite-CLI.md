@@ -1,6 +1,6 @@
 While BiteVM is a library intended for use as an embedded virtual machine in a Unity or C# application, we have made a command line interface available for playing around with the language and executing your own programs without needing to compile a C# application.
 
-You can download the Bite CLI `bitevm` [here](http://link.to.bitevm).
+You can download the Bite CLI `bitevm` [here](https://github.com/Maximilian-Winter/Bite-Programming-Language/releases/download/alpha-release/Bite-Language-Alpha-v0.1.zip).
 
 You will need .NET 4.6.2, which should already be available on all Windows 10 and 11 machines. `bitevm` is also available in Linux-x64 and OSX-x64!
 
