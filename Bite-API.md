@@ -39,7 +39,9 @@ This is currently only used for unit testing.
 
 # BiteProgram
 
-A `BiteProgram` contains compiled bytecode and data.
+A `BiteProgram` contains compiled bytecode.
+
+## Run
 
 ```cs
 BiteResult Run( Dictionary <string, object> externalObjects = null )
@@ -47,7 +49,19 @@ BiteResult Run( Dictionary <string, object> externalObjects = null )
 
 A convenience method that creates a `BiteVM`, executes the `BiteProgram` and returns the status of execution and last value on the stack (if any) in a `BiteResult`.
 
-# BiteVM
+```cs
+BiteResult Run( CancellationToken cancellationToken, Dictionary < string, object > externalObjects = null )
+```
+
+A convenience method that creates a `BiteVM`, executes the `BiteProgram` and returns the status of execution and last value on the stack (if any) in a `BiteResult`.
+
+## RunAsync
+
+```cs
+Task < BiteResult > RunAsync( CancellationToken cancellationToken, Dictionary < string, object > externalObjects = null )
+```
+
+# BiteVm
 
 ```cs
 void InitVm()
