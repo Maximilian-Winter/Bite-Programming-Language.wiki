@@ -10,11 +10,6 @@ The first parameter is the C# Type, the second is an alias used in Bite to ident
 After this, you can use the registered class, in Bite code, through the `NetLanguageInterface` like so:
 
 ```
-module NetLanguageExample;
-
-import System;
-using System;
-
 // Get the static class System.Console
 var Console = NetLanguageInterface("Console");
 
@@ -83,13 +78,6 @@ public class TestClassCSharp
 Here are more examples of the use of the `NetLanguageInterface`
 
 ```
-// Create a variable that holds a static class. In this case it is System.Console.
-var Console = NetLanguageInterface("Console");
-
-// Use the variable declared before and call the WriteLine method.
-Console.WriteLine("Hello World!");
-
-
 // Create a variable that holds an instance of TestClassCSharp through use of the default constructor.
 var TestCSharp1 = NetLanguageInterface("TestClassCSharp", true);
 
